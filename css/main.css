@@ -1,0 +1,24 @@
+body {
+  font-family: "Oswald", sans-serif;
+}
+
+.our-store .title {
+  width: fit-content;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.our-store .product-inputs .form-control {
+  border-width: 2px !important;
+}
+
+.our-store .product-inputs .form-control:focus {
+  box-shadow: none;
+  border-color: darkblue !important;
+}
+
+
+.our-store .product-inputs .btn-add{
+    background-color: blue;
+    color: #fff;
+}
